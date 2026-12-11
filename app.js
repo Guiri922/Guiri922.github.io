@@ -434,7 +434,7 @@ function App() {
                             : 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/30'
                         }`}
                       >
-                        {item.type} · {item.category}
+                        {item.type === 'Certificado' ? item.type : `${item.type} · ${item.category}`}
                       </span>
                       <span className="text-xs font-mono text-slate-400">{item.badge}</span>
                     </div>
